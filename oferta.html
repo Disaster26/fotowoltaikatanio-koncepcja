@@ -338,6 +338,9 @@ figure{margin:0}
 .galeria button:focus-visible{outline:3px solid var(--z);outline-offset:2px}
 .inne{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
 .inne .rk h2{font-size:22px}
+.inne.dwa{grid-template-columns:repeat(2,1fr)}
+.galeria.dwa{grid-template-columns:repeat(2,1fr);max-width:620px}
+.galeria.dwa button{aspect-ratio:3/4}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:60;background:rgba(8,15,11,.94);display:none;align-items:center;justify-content:center;touch-action:pan-y}
@@ -409,7 +412,7 @@ figure{margin:0}
  .dane-r{grid-template-columns:1fr 1fr}
  .dane-r div:last-child:nth-child(odd){grid-column:1/-1}
  .galeria{grid-template-columns:1fr 1fr;gap:8px}
- .inne{grid-template-columns:1fr;gap:28px}
+ .inne,.inne.dwa{grid-template-columns:1fr;gap:28px}
  .kompl .modul.cztery{grid-template-columns:1fr}
  .cta{padding:56px 0}
  .lb .pop,.lb .nast{top:auto;bottom:12px;transform:none}
@@ -456,7 +459,7 @@ figure{margin:0}
   <div class="string" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <h2>Czym się zajmujemy</h2>
   <p class="lead">Fotowoltaika dla domów i firm oraz usługi elektryczne w budynkach jedno- i wielorodzinnych. Klimatyzacje i pompy ciepła montujemy także razem z fotowoltaiką.</p>
-  <div class="uslugi"><a class="usl" href="instalacje-fotowoltaiczne.html"><div class="foto"><img src="img/dom63-5-1280.webp" srcset="img/dom63-5-480.webp 480w, img/dom63-5-800.webp 800w, img/dom63-5-1280.webp 1280w" sizes="(min-width:900px) 600px, 100vw" width="1280" height="840" loading=lazy alt="Montaż paneli fotowoltaicznych na dachu"></div><div class="usl-t"><h2>Instalacje fotowoltaiczne</h2><p>Bezpłatna wycena, dobór, dostawa kompletu, montaż, zgłoszenie do zakładu energetycznego, pomoc w dofinansowaniu i serwis.</p><span class="dalej">Szczegóły</span></div></a><a class="usl" href="uslugi-elektryczne.html"><div class="foto"><img src="img/dom63-8-960.webp" width="960" height="1160" loading=lazy alt="Rozdzielnica elektryczna z zabezpieczeniami"></div><div class="usl-t"><h2>Usługi elektryczne</h2><p>Nowe instalacje i modernizacje, kamery, alarmy i sieci, wymiana tablic i WLZ, gniazda, lampy, AGD, pomiary.</p><span class="dalej">Szczegóły</span></div></a><a class="usl" href="klimatyzacje.html"><div class="foto"><img src="img/klim-1-1280.webp" srcset="img/klim-1-480.webp 480w, img/klim-1-800.webp 800w, img/klim-1-1280.webp 1280w" sizes="(min-width:900px) 600px, 100vw" width="1280" height="960" loading=lazy alt="Jednostka zewnętrzna klimatyzacji na dachu płaskim"></div><div class="usl-t"><h2>Klimatyzacje</h2><p>Dobór i montaż klimatyzacji w domach i firmach, z podłączeniem elektrycznym. Także razem z fotowoltaiką.</p><span class="dalej">Szczegóły</span></div></a><a class="usl" href="pompy-ciepla.html"><div class="foto siatka" aria-hidden="true"><span>Ogrzewanie zasilane słońcem</span></div><div class="usl-t"><h2>Pompy ciepła</h2><p>Dobór i montaż pompy ciepła z podłączeniem elektrycznym, najlepiej w parze z instalacją fotowoltaiczną.</p><span class="dalej">Szczegóły</span></div></a></div>
+  <div class="uslugi"><a class="usl" href="instalacje-fotowoltaiczne.html"><div class="foto"><img src="img/dom63-5-1280.webp" srcset="img/dom63-5-480.webp 480w, img/dom63-5-800.webp 800w, img/dom63-5-1280.webp 1280w" sizes="(min-width:900px) 600px, 100vw" width="1280" height="840" loading=lazy alt="Montaż paneli fotowoltaicznych na dachu"></div><div class="usl-t"><h2>Instalacje fotowoltaiczne</h2><p>Bezpłatna wycena, dobór, dostawa kompletu, montaż, zgłoszenie do zakładu energetycznego, pomoc w dofinansowaniu i serwis.</p><span class="dalej">Szczegóły</span></div></a><a class="usl" href="uslugi-elektryczne.html"><div class="foto"><img src="img/dom63-8-960.webp" width="960" height="1160" loading=lazy alt="Rozdzielnica elektryczna z zabezpieczeniami"></div><div class="usl-t"><h2>Usługi elektryczne</h2><p>Nowe instalacje i modernizacje, kamery, alarmy i sieci, wymiana tablic i WLZ, gniazda, lampy, AGD, pomiary.</p><span class="dalej">Szczegóły</span></div></a><a class="usl" href="klimatyzacje.html"><div class="foto"><img src="img/klim-1-1280.webp" srcset="img/klim-1-480.webp 480w, img/klim-1-800.webp 800w, img/klim-1-1280.webp 1280w" sizes="(min-width:900px) 600px, 100vw" width="1280" height="960" loading=lazy alt="Jednostka zewnętrzna klimatyzacji na dachu płaskim"></div><div class="usl-t"><h2>Klimatyzacje</h2><p>Dobór i montaż klimatyzacji w domach i firmach, z podłączeniem elektrycznym. Także razem z fotowoltaiką.</p><span class="dalej">Szczegóły</span></div></a><a class="usl" href="pompy-ciepla.html"><div class="foto"><img src="img/pompa-1-1280.webp" srcset="img/pompa-1-480.webp 480w, img/pompa-1-800.webp 800w, img/pompa-1-1280.webp 1280w" sizes="(min-width:900px) 600px, 100vw" width="1280" height="1707" loading=lazy alt="Jednostka zewnętrzna pompy ciepła przy domu jednorodzinnym"></div><div class="usl-t"><h2>Pompy ciepła</h2><p>Dobór i montaż pompy ciepła z podłączeniem elektrycznym, najlepiej w parze z instalacją fotowoltaiczną.</p><span class="dalej">Szczegóły</span></div></a></div>
  </div>
 </section>
 <section class="kompl">

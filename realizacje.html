@@ -339,6 +339,9 @@ figure{margin:0}
 .galeria button:focus-visible{outline:3px solid var(--z);outline-offset:2px}
 .inne{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
 .inne .rk h2{font-size:22px}
+.inne.dwa{grid-template-columns:repeat(2,1fr)}
+.galeria.dwa{grid-template-columns:repeat(2,1fr);max-width:620px}
+.galeria.dwa button{aspect-ratio:3/4}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:60;background:rgba(8,15,11,.94);display:none;align-items:center;justify-content:center;touch-action:pan-y}
@@ -410,7 +413,7 @@ figure{margin:0}
  .dane-r{grid-template-columns:1fr 1fr}
  .dane-r div:last-child:nth-child(odd){grid-column:1/-1}
  .galeria{grid-template-columns:1fr 1fr;gap:8px}
- .inne{grid-template-columns:1fr;gap:28px}
+ .inne,.inne.dwa{grid-template-columns:1fr;gap:28px}
  .kompl .modul.cztery{grid-template-columns:1fr}
  .cta{padding:56px 0}
  .lb .pop,.lb .nast{top:auto;bottom:12px;transform:none}
@@ -466,6 +469,13 @@ figure{margin:0}
   <h2>Montaże klimatyzacji</h2>
   <p class="lead">Klimatyzatory w domach, mieszkaniach i lokalach usługowych. Więcej zdjęć i szczegóły usługi na stronie <a class="link-z" href="klimatyzacje.html#galeria">Klimatyzacje</a>.</p>
   <div class="inne"><a class="rk" href="klimatyzacje.html#galeria"><div class="kadr"><img src="img/klim-1-800.webp" width="800" height="600" loading=lazy alt="Jednostka zewnętrzna klimatyzacji Rotenso na dachu płaskim, ustawiona na podstawach dachowych"></div><h2>Jednostka zewnętrzna na dachu płaskim</h2></a><a class="rk" href="klimatyzacje.html#galeria"><div class="kadr"><img src="img/klim-2-800.webp" width="800" height="1067" loading=lazy alt="Dwie jednostki zewnętrzne klimatyzacji Rotenso na ścianie szczytowej domu jednorodzinnego"></div><h2>Dom jednorodzinny, dwie jednostki</h2></a><a class="rk" href="klimatyzacje.html#galeria"><div class="kadr"><img src="img/klim-3-800.webp" width="800" height="1067" loading=lazy alt="Jednostka zewnętrzna klimatyzacji na stalowej konstrukcji na dachu budynku usługowego"></div><h2>Konstrukcja dachowa, budynek usługowy</h2></a></div>
+ </div>
+</section>
+<section style="padding:80px 0">
+ <div class="wrap">
+  <h2>Montaż pompy ciepła</h2>
+  <p class="lead">Pompa ciepła w domu jednorodzinnym: jednostka zewnętrzna i moduł wewnętrzny z zasobnikiem ciepłej wody. Szczegóły usługi na stronie <a class="link-z" href="pompy-ciepla.html#galeria">Pompy ciepła</a>.</p>
+  <div class="inne dwa"><a class="rk" href="pompy-ciepla.html#galeria"><div class="kadr"><img src="img/pompa-1-800.webp" width="800" height="1067" loading=lazy alt="Jednostka zewnętrzna pompy ciepła Gree przy domu jednorodzinnym, na betonowych podstawach pod daszkiem z blachodachówki"></div><h2>Jednostka zewnętrzna przy domu</h2></a><a class="rk" href="pompy-ciepla.html#galeria"><div class="kadr"><img src="img/pompa-2-800.webp" width="800" height="1067" loading=lazy alt="Moduł wewnętrzny pompy ciepła Gree Versati III z zasobnikiem ciepłej wody Ferroli w pomieszczeniu technicznym domu"></div><h2>Moduł wewnętrzny z zasobnikiem ciepłej wody</h2></a></div>
  </div>
 </section>
 <section class="cta">

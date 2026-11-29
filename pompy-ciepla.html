@@ -13,6 +13,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/BarlowCondensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/pompa-1-1280.webp" imagesrcset="img/pompa-1-480.webp 480w, img/pompa-1-800.webp 800w, img/pompa-1-1280.webp 1280w" imagesizes="(min-width:900px) 46vw, 100vw" fetchpriority="high">
 <style>
 @font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/Barlow-400-latin.woff2) format("woff2");unicode-range:U+0000-00FF}
 @font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/Barlow-400-latin-ext.woff2) format("woff2");unicode-range:U+0100-024F,U+2010-2027}
@@ -338,6 +339,9 @@ figure{margin:0}
 .galeria button:focus-visible{outline:3px solid var(--z);outline-offset:2px}
 .inne{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
 .inne .rk h2{font-size:22px}
+.inne.dwa{grid-template-columns:repeat(2,1fr)}
+.galeria.dwa{grid-template-columns:repeat(2,1fr);max-width:620px}
+.galeria.dwa button{aspect-ratio:3/4}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:60;background:rgba(8,15,11,.94);display:none;align-items:center;justify-content:center;touch-action:pan-y}
@@ -409,7 +413,7 @@ figure{margin:0}
  .dane-r{grid-template-columns:1fr 1fr}
  .dane-r div:last-child:nth-child(odd){grid-column:1/-1}
  .galeria{grid-template-columns:1fr 1fr;gap:8px}
- .inne{grid-template-columns:1fr;gap:28px}
+ .inne,.inne.dwa{grid-template-columns:1fr;gap:28px}
  .kompl .modul.cztery{grid-template-columns:1fr}
  .cta{padding:56px 0}
  .lb .pop,.lb .nast{top:auto;bottom:12px;transform:none}
@@ -441,14 +445,14 @@ figure{margin:0}
  </div>
 </header>
 <main>
-<section class="ph bez" style="padding:0">
+<section class="ph" style="padding:0">
  <div class="ph-panel"><div class="ph-in">
   <ol class="okr"><li><a href="index.html">Strona główna</a></li><li><a href="oferta.html">Oferta</a></li><li aria-current="page">Pompy ciepła</li></ol>
   <h1>Pompy ciepła w Poznaniu i Wielkopolsce</h1>
   <p class="opis">Ogrzewanie i ciepła woda z pompy ciepła, zasilanej prądem z własnej instalacji fotowoltaicznej.</p>
   <div class="hero-btns"><a class="btn btn-z" href="wycena.html">Bezpłatna wycena</a><a class="btn btn-o" href="tel:+48511280500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>511 280 500</a></div>
  </div></div>
- 
+ <div class="ph-foto"><img src="img/pompa-1-1280.webp" srcset="img/pompa-1-480.webp 480w, img/pompa-1-800.webp 800w, img/pompa-1-1280.webp 1280w" sizes="(min-width:900px) 46vw, 100vw" width="1280" height="1707" alt="Jednostka zewnętrzna pompy ciepła Gree przy domu jednorodzinnym, na betonowych podstawach pod daszkiem z blachodachówki" fetchpriority="high"></div>
 </section>
 
 <section>
@@ -457,6 +461,9 @@ figure{margin:0}
 <p>Dobór pompy ciepła zaczynamy od budynku: metrażu, ocieplenia, rodzaju ogrzewania (podłogówka, grzejniki) i zapotrzebowania na ciepłą wodę. Na tej podstawie proponujemy urządzenie i miejsce montażu.</p>
 <h2>Co obejmuje usługa</h2>
 <ul class="lista"><li>bezpłatna wycena i dobór pompy ciepła</li><li>montaż urządzenia</li><li>podłączenie elektryczne i zabezpieczenia</li><li>uruchomienie i pokazanie obsługi</li><li>pompa ciepła razem z fotowoltaiką</li><li>informacja o możliwym dofinansowaniu</li></ul>
+<h2>Nasz montaż pompy ciepła</h2>
+<p>Pompa ciepła typu split w domu jednorodzinnym: jednostka zewnętrzna na podstawach przy ścianie, osłonięta daszkiem, a w pomieszczeniu technicznym moduł wewnętrzny z zasobnikiem ciepłej wody. Kliknij zdjęcie, żeby je powiększyć.</p>
+<div class="galeria dwa" id="galeria"><button type="button" data-duze="img/pompa-1-1280.webp" aria-label="Powiększ zdjęcie 1"><img src="img/pompa-1-800.webp" width="800" height="1067" loading=lazy alt="Jednostka zewnętrzna pompy ciepła Gree przy domu jednorodzinnym, na betonowych podstawach pod daszkiem z blachodachówki"></button><button type="button" data-duze="img/pompa-2-1280.webp" aria-label="Powiększ zdjęcie 2"><img src="img/pompa-2-800.webp" width="800" height="1067" loading=lazy alt="Moduł wewnętrzny pompy ciepła Gree Versati III z zasobnikiem ciepłej wody Ferroli w pomieszczeniu technicznym domu"></button></div>
 <h2>Pompa ciepła i fotowoltaika</h2>
 <p>Pompa ciepła zużywa prąd, więc najlepiej pracuje w parze z <a href="instalacje-fotowoltaiczne.html">instalacją fotowoltaiczną</a>. Planując obie rzeczy razem, dobieramy moc paneli tak, żeby pokryły także ogrzewanie.</p>
 <figure class="foto-w"><img src="img/grunt20-3-1280.webp" srcset="img/grunt20-3-480.webp 480w, img/grunt20-3-800.webp 800w, img/grunt20-3-1280.webp 1280w" sizes="(min-width:1100px) 760px, 100vw" width="1280" height="747" loading=lazy alt="Naziemna instalacja fotowoltaiczna 20 kWp"><figcaption>Naziemna instalacja 20 kWp. Większa moc paneli pozwala zasilić też pompę ciepła.</figcaption></figure></div>
