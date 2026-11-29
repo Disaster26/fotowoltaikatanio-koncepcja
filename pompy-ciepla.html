@@ -275,6 +275,7 @@ footer nav a:hover{color:var(--zc)}
 .ph .hero-btns{margin-top:30px}
 .ph-foto{position:relative;overflow:hidden}
 .ph-foto img{width:100%;height:100%;object-fit:cover}
+.ph-foto.pion{height:min(740px,calc(100svh - 70px))}
 .ph-foto::after{content:"";position:absolute;inset:0;border-left:6px solid var(--z);pointer-events:none}
 .okr{display:flex;flex-wrap:wrap;gap:6px;font-size:15px;color:#A9D97D;list-style:none;margin:0;padding:0}
 .okr li+li::before{content:"/";margin-right:6px;color:#5E7466}
@@ -399,7 +400,7 @@ figure{margin:0}
 }
 @media (max-width:900px){
  .ph{grid-template-columns:1fr;min-height:0}
- .ph-foto{order:-1;height:clamp(150px,28svh,280px)}
+ .ph-foto,.ph-foto.pion{order:-1;height:clamp(150px,28svh,280px)}
  .ph-foto::after{border-left:0;border-bottom:5px solid var(--z)}
  .ph-panel,.ph.bez .ph-panel{padding:24px 20px 30px}
  .ph.bez .ph-in{padding:0}
@@ -452,7 +453,7 @@ figure{margin:0}
   <p class="opis">Ogrzewanie i ciepła woda z pompy ciepła, zasilanej prądem z własnej instalacji fotowoltaicznej.</p>
   <div class="hero-btns"><a class="btn btn-z" href="wycena.html">Bezpłatna wycena</a><a class="btn btn-o" href="tel:+48511280500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>511 280 500</a></div>
  </div></div>
- <div class="ph-foto"><img src="img/pompa-1-1280.webp" srcset="img/pompa-1-480.webp 480w, img/pompa-1-800.webp 800w, img/pompa-1-1280.webp 1280w" sizes="(min-width:900px) 46vw, 100vw" width="1280" height="1707" alt="Jednostka zewnętrzna pompy ciepła Gree przy domu jednorodzinnym, na betonowych podstawach pod daszkiem z blachodachówki" fetchpriority="high"></div>
+ <div class="ph-foto pion"><img src="img/pompa-1-1280.webp" srcset="img/pompa-1-480.webp 480w, img/pompa-1-800.webp 800w, img/pompa-1-1280.webp 1280w" sizes="(min-width:900px) 46vw, 100vw" width="1280" height="1707" alt="Jednostka zewnętrzna pompy ciepła Gree przy domu jednorodzinnym, na betonowych podstawach pod daszkiem z blachodachówki" fetchpriority="high"></div>
 </section>
 
 <section>

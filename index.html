@@ -271,6 +271,7 @@ footer nav a:hover{color:var(--zc)}
 .ph .hero-btns{margin-top:30px}
 .ph-foto{position:relative;overflow:hidden}
 .ph-foto img{width:100%;height:100%;object-fit:cover}
+.ph-foto.pion{height:min(740px,calc(100svh - 70px))}
 .ph-foto::after{content:"";position:absolute;inset:0;border-left:6px solid var(--z);pointer-events:none}
 .okr{display:flex;flex-wrap:wrap;gap:6px;font-size:15px;color:#A9D97D;list-style:none;margin:0;padding:0}
 .okr li+li::before{content:"/";margin-right:6px;color:#5E7466}
@@ -395,7 +396,7 @@ figure{margin:0}
 }
 @media (max-width:900px){
  .ph{grid-template-columns:1fr;min-height:0}
- .ph-foto{order:-1;height:clamp(150px,28svh,280px)}
+ .ph-foto,.ph-foto.pion{order:-1;height:clamp(150px,28svh,280px)}
  .ph-foto::after{border-left:0;border-bottom:5px solid var(--z)}
  .ph-panel,.ph.bez .ph-panel{padding:24px 20px 30px}
  .ph.bez .ph-in{padding:0}
