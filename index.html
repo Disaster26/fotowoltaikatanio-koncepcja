@@ -339,6 +339,9 @@ figure{margin:0}
 .inne.dwa{grid-template-columns:repeat(2,1fr)}
 .galeria.dwa{grid-template-columns:repeat(2,1fr);max-width:620px}
 .galeria.dwa button{aspect-ratio:3/4}
+.galeria.pionowe button{aspect-ratio:3/4}
+.galeria.cztery{grid-template-columns:repeat(4,1fr)}
+.inne .rk .kadr.pion{aspect-ratio:3/4}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:60;background:rgba(8,15,11,.94);display:none;align-items:center;justify-content:center;touch-action:pan-y}
@@ -393,6 +396,7 @@ figure{margin:0}
  .tresc{grid-template-columns:1fr;gap:40px}
  .boczny{position:static}
  .kompl .modul.cztery{grid-template-columns:repeat(2,1fr)}
+ .galeria.cztery{grid-template-columns:repeat(3,1fr)}
 }
 @media (max-width:900px){
  .ph{grid-template-columns:1fr;min-height:0}
@@ -409,7 +413,7 @@ figure{margin:0}
  .usl-t{padding:22px 20px 26px}
  .dane-r{grid-template-columns:1fr 1fr}
  .dane-r div:last-child:nth-child(odd){grid-column:1/-1}
- .galeria{grid-template-columns:1fr 1fr;gap:8px}
+ .galeria,.galeria.cztery{grid-template-columns:1fr 1fr;gap:8px}
  .inne,.inne.dwa{grid-template-columns:1fr;gap:28px}
  .kompl .modul.cztery{grid-template-columns:1fr}
  .cta{padding:56px 0}
@@ -420,7 +424,7 @@ figure{margin:0}
  .cookies .btn{flex:1}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Fotowoltaika tanio", "description": "Instalacje fotowoltaiczne, usługi elektryczne, klimatyzacje i pompy ciepła. Poznań i Wielkopolska.", "telephone": "+48 511 280 500", "email": "biuro@fotowoltaika-tanio.com.pl", "url": "https://fotowoltaika-tanio.com.pl/", "areaServed": [{"@type": "City", "name": "Poznań"}, {"@type": "AdministrativeArea", "name": "Wielkopolska"}], "founder": {"@type": "Person", "name": "Adam Stanisławiak"}, "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instalacje fotowoltaiczne"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Usługi elektryczne"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Montaż klimatyzacji"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pompy ciepła"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Fotowoltaika tanio", "description": "Instalacje fotowoltaiczne, magazyny energii, ładowarki samochodowe, usługi elektryczne, klimatyzacje i pompy ciepła. Poznań i Wielkopolska.", "telephone": "+48 511 280 500", "email": "biuro@fotowoltaika-tanio.com.pl", "url": "https://fotowoltaika-tanio.com.pl/", "areaServed": [{"@type": "City", "name": "Poznań"}, {"@type": "AdministrativeArea", "name": "Wielkopolska"}], "address": {"@type": "PostalAddress", "streetAddress": "ul. Mikołaja Reja 14", "postalCode": "64-530", "addressLocality": "Kaźmierz", "addressCountry": "PL"}, "founder": {"@type": "Person", "name": "Adam Stanisławiak"}, "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instalacje fotowoltaiczne"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Magazyny energii"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Montaż ładowarek samochodowych"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Usługi elektryczne"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Montaż klimatyzacji"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pompy ciepła"}}]}</script>
 </head>
 <body>
 
@@ -431,12 +435,12 @@ figure{margin:0}
    <div><b>Fotowoltaika tanio</b><em>fotowoltaika i usługi elektryczne</em></div>
   </a>
   <nav class="menu" aria-label="Menu">
-   <div class="roz"><a href="oferta.html">Oferta</a><div class="podmenu"><a href="instalacje-fotowoltaiczne.html">Instalacje fotowoltaiczne</a><a href="uslugi-elektryczne.html">Usługi elektryczne</a><a href="klimatyzacje.html">Klimatyzacje</a><a href="pompy-ciepla.html">Pompy ciepła</a></div></div><a href="realizacje.html">Realizacje</a><a href="wycena.html">Bezpłatna wycena</a><a href="kontakt.html">Kontakt</a>
+   <div class="roz"><a href="oferta.html">Oferta</a><div class="podmenu"><a href="instalacje-fotowoltaiczne.html">Instalacje fotowoltaiczne</a><a href="uslugi-elektryczne.html">Usługi elektryczne</a><a href="klimatyzacje.html">Klimatyzacje</a><a href="pompy-ciepla.html">Pompy ciepła</a><a href="magazyny-energii.html">Magazyny energii</a><a href="ladowarki-samochodowe.html">Montaż ładowarek samochodowych</a></div></div><a href="realizacje.html">Realizacje</a><a href="wycena.html">Bezpłatna wycena</a><a href="kontakt.html">Kontakt</a>
   </nav>
   <a class="tel-top" href="tel:+48511280500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>511 280 500</a>
   <button class="burger" aria-label="Otwórz menu" aria-expanded="false"><span></span></button>
   <nav class="mob" aria-label="Menu mobilne">
-   <a href="oferta.html">Oferta</a><a class="sub" href="instalacje-fotowoltaiczne.html">Instalacje fotowoltaiczne</a><a class="sub" href="uslugi-elektryczne.html">Usługi elektryczne</a><a class="sub" href="klimatyzacje.html">Klimatyzacje</a><a class="sub" href="pompy-ciepla.html">Pompy ciepła</a><a href="realizacje.html">Realizacje</a><a href="wycena.html">Bezpłatna wycena</a><a href="kontakt.html">Kontakt</a>
+   <a href="oferta.html">Oferta</a><a class="sub" href="instalacje-fotowoltaiczne.html">Instalacje fotowoltaiczne</a><a class="sub" href="uslugi-elektryczne.html">Usługi elektryczne</a><a class="sub" href="klimatyzacje.html">Klimatyzacje</a><a class="sub" href="pompy-ciepla.html">Pompy ciepła</a><a class="sub" href="magazyny-energii.html">Magazyny energii</a><a class="sub" href="ladowarki-samochodowe.html">Montaż ładowarek samochodowych</a><a href="realizacje.html">Realizacje</a><a href="wycena.html">Bezpłatna wycena</a><a href="kontakt.html">Kontakt</a>
    <a class="btn btn-z" href="tel:+48511280500">Zadzwoń: 511 280 500</a>
   </nav>
  </div>
@@ -466,7 +470,7 @@ figure{margin:0}
   <p class="lead">Fotowoltaika dla domów i firm oraz usługi elektryczne w budynkach jedno- i wielorodzinnych. Jedna ekipa od pierwszej rozmowy do serwisu.</p>
   <div class="oferta-grid">
    <article class="kafel">
-    <div class="foto"><img src="img/dom63-5-800.webp" srcset="img/dom63-5-480.webp 480w, img/dom63-5-800.webp 800w" sizes="(min-width:1100px) 680px, 100vw" width="800" height="525" loading="lazy" alt="Montaż paneli fotowoltaicznych na dachu z dachówki"></div>
+    <div class="foto"><img src="img/pv-9-800.webp" srcset="img/pv-9-480.webp 480w, img/pv-9-800.webp 800w" sizes="(min-width:1100px) 680px, 100vw" width="800" height="533" loading="lazy" alt="Instalacja fotowoltaiczna na dachu hali"></div>
     <div class="kafel-tresc">
      <h3>Instalacje fotowoltaiczne</h3>
      <p>Podczas rozmowy szacujemy rozmiar i typ instalacji dopasowanej do Państwa zużycia. Doradzamy miejsce i sposób montażu paneli i falownika, a po podpisaniu umowy dostarczamy i montujemy cały komplet.</p>
@@ -482,7 +486,7 @@ figure{margin:0}
     </div>
    </article>
    <article class="kafel el">
-    <div class="foto"><img src="img/rozdzielnica-600.webp" width="600" height="725" loading="lazy" alt="Rozdzielnica instalacji fotowoltaicznej DC i AC"></div>
+    <div class="foto"><img src="img/pv-17-800.webp" width="800" height="600" loading="lazy" alt="Falownik i rozdzielnica z zabezpieczeniami"></div>
     <div class="kafel-tresc">
      <h3>Usługi elektryczne</h3>
      <p>Projekt i wykonanie instalacji w nowych i modernizowanych budynkach.</p>
@@ -498,8 +502,8 @@ figure{margin:0}
    </article>
   </div>
   <div class="takze">
-   <p><b>Klimatyzacje i pompy ciepła</b>Zapytaj o montaż razem z fotowoltaiką - prąd z dachu zasili też ogrzewanie i chłodzenie.</p>
-   <span style="display:flex;gap:24px;flex-wrap:wrap"><a class="link-z" href="klimatyzacje.html">Klimatyzacje</a><a class="link-z" href="pompy-ciepla.html">Pompy ciepła</a></span>
+   <p><b>Magazyny energii, ładowarki, klimatyzacje i pompy ciepła</b>Zapytaj o montaż razem z fotowoltaiką - prąd z dachu zasili też auto, ogrzewanie i chłodzenie.</p>
+   <span style="display:flex;gap:10px 24px;flex-wrap:wrap"><a class="link-z" href="magazyny-energii.html">Magazyny energii</a><a class="link-z" href="ladowarki-samochodowe.html">Ładowarki samochodowe</a><a class="link-z" href="klimatyzacje.html">Klimatyzacje</a><a class="link-z" href="pompy-ciepla.html">Pompy ciepła</a></span>
   </div>
  </div>
 </section>
@@ -524,34 +528,34 @@ figure{margin:0}
  <div class="wrap">
   <div class="string" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="real-head">
-   <div><h2>Nasze realizacje</h2><p class="lead">Wybrane instalacje z Poznania i okolic. Przesuń, żeby zobaczyć kolejne, albo <a href="realizacje.html" class="link-z">zobacz wszystkie realizacje</a>.</p></div>
-   <div class="strz"><button type="button" data-k="-1" aria-label="Poprzednia realizacja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-k="1" aria-label="Następna realizacja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button></div>
+   <div><h2>Nasze realizacje</h2><p class="lead">Zdjęcia z naszych montaży. Przesuń, żeby zobaczyć kolejne, albo <a href="realizacje.html" class="link-z">zobacz wszystkie realizacje</a>.</p></div>
+   <div class="strz"><button type="button" data-k="-1" aria-label="Poprzednie zdjęcie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-k="1" aria-label="Następne zdjęcie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button></div>
   </div>
  </div>
  <div class="tor" id="tor">
-  <article class="real" data-link="realizacja-instalacja-naziemna-20-kwp.html">
-   <div class="kadr"><img src="img/grunt20-3-800.webp" width="800" height="467" loading="lazy" alt="Naziemna instalacja fotowoltaiczna 20 kWp"></div>
-   <div class="mini"><img src="img/grunt20-1-480.webp" width="480" height="280" loading="lazy" alt="Instalacja naziemna 20 kWp - widok z boku"><img src="img/grunt20-2-480.webp" width="480" height="280" loading="lazy" alt="Instalacja naziemna 20 kWp - rząd paneli"><img src="img/grunt20-4-480.webp" width="480" height="280" loading="lazy" alt="Instalacja naziemna 20 kWp - konstrukcja"></div>
-   <h3><a href="realizacja-instalacja-naziemna-20-kwp.html"><span class="moc">20 kWp</span>Instalacja naziemna</a></h3>
-   <p>Panele na konstrukcji gruntowej, Poznań.</p>
+  <article class="real" data-link="realizacje.html#galeria">
+   <div class="kadr"><img src="img/dom10-4-800.webp" width="800" height="467" loading=lazy alt="Czarne panele fotowoltaiczne na dachu domu jednorodzinnego w Poznaniu"></div>
   </article>
-  <article class="real" data-link="realizacja-dom-jednorodzinny-10-kwp.html">
-   <div class="kadr"><img src="img/dom10-4-800.webp" width="800" height="467" loading="lazy" alt="Instalacja fotowoltaiczna 10 kWp na dachu domu"></div>
-   <div class="mini"><img src="img/dom10-1-480.webp" width="480" height="280" loading="lazy" alt="Dach przed montażem"><img src="img/dom10-5-480.webp" width="480" height="280" loading="lazy" alt="Czarne panele na dachu"><img src="img/dom10-6-480.webp" width="480" height="280" loading="lazy" alt="Panele z bliska"></div>
-   <h3><a href="realizacja-dom-jednorodzinny-10-kwp.html"><span class="moc">10 kWp</span>Dom jednorodzinny, Poznań</a></h3>
-   <p>Czarne panele na dachu z dachówki.</p>
+  <article class="real" data-link="realizacje.html#galeria">
+   <div class="kadr"><img src="img/grunt20-3-800.webp" width="800" height="467" loading=lazy alt="Naziemna instalacja fotowoltaiczna na konstrukcji gruntowej"></div>
   </article>
-  <article class="real" data-link="realizacja-dom-jednorodzinny-6-3-kwp.html">
-   <div class="kadr"><img src="img/dom63-3-800.webp" width="800" height="525" loading="lazy" alt="Instalacja 6,3 kWp na dachu domu"></div>
-   <div class="mini"><img src="img/dom63-1-480.webp" width="480" height="315" loading="lazy" alt="Konstrukcja montażowa na dachu"><img src="img/dom63-6-480.webp" width="480" height="315" loading="lazy" alt="19 paneli na dachu"><img src="img/dom63-7-480.webp" width="480" height="315" loading="lazy" alt="Falownik instalacji"></div>
-   <h3><a href="realizacja-dom-jednorodzinny-6-3-kwp.html"><span class="moc">6,3 kWp</span>Dom jednorodzinny</a></h3>
-   <p>19 paneli po 330 Wp, falownik i rozdzielnica DC/AC.</p>
+  <article class="real" data-link="realizacje.html#galeria">
+   <div class="kadr"><img src="img/pv-8-800.webp" width="800" height="600" loading=lazy alt="Rząd paneli fotowoltaicznych na konstrukcji naziemnej przy budynku firmy"></div>
   </article>
-  <article class="real" data-link="realizacja-instalacja-dachowa-3-3-kwp.html">
-   <div class="kadr"><img src="img/dom33-3-800.webp" width="800" height="394" loading="lazy" alt="Instalacja fotowoltaiczna 3,3 kWp"></div>
-   <div class="mini"><img src="img/dom33-1-480.webp" width="480" height="236" loading="lazy" alt="Panele 3,3 kWp z bliska"><img src="img/dom33-2-480.webp" width="480" height="236" loading="lazy" alt="Panele na dachu"><img src="img/dom33-4-480.webp" width="480" height="236" loading="lazy" alt="Instalacja na tle dachu"></div>
-   <h3><a href="realizacja-instalacja-dachowa-3-3-kwp.html"><span class="moc">3,3 kWp</span>Mała instalacja dachowa</a></h3>
-   <p>Montaż paneli na dachu, Poznań.</p>
+  <article class="real" data-link="realizacje.html#galeria">
+   <div class="kadr"><img src="img/pv-2-800.webp" width="800" height="533" loading=lazy alt="Panele fotowoltaiczne na dachu budynku gospodarczego"></div>
+  </article>
+  <article class="real" data-link="realizacje.html#galeria">
+   <div class="kadr"><img src="img/pv-9-800.webp" width="800" height="533" loading=lazy alt="Duża instalacja fotowoltaiczna na dachu hali z blachy trapezowej"></div>
+  </article>
+  <article class="real" data-link="realizacje.html#galeria">
+   <div class="kadr"><img src="img/pv-14-800.webp" width="800" height="600" loading=lazy alt="Instalacja fotowoltaiczna na dachu parterowego domu"></div>
+  </article>
+  <article class="real" data-link="realizacje.html#galeria">
+   <div class="kadr"><img src="img/pv-18-800.webp" width="800" height="600" loading=lazy alt="Panele fotowoltaiczne na całej połaci dachu stodoły z cegły"></div>
+  </article>
+  <article class="real" data-link="realizacje.html#galeria">
+   <div class="kadr"><img src="img/pv-7-800.webp" width="800" height="600" loading=lazy alt="Panele fotowoltaiczne na dachu płaskim budynku biurowego"></div>
   </article>
  </div>
 </section>
@@ -566,6 +570,7 @@ figure{margin:0}
     <li><b>Fotowoltaika:</b> podaj średni rachunek za prąd i rodzaj dachu</li>
     <li><b>Usługi elektryczne:</b> opisz krótko, co trzeba zrobić</li>
     <li><b>Klimatyzacja, pompa ciepła:</b> metraż i rodzaj budynku</li>
+    <li><b>Magazyn energii, ładowarka:</b> moc instalacji PV albo samochód i miejsce montażu</li>
    </ul>
    <a class="tel-duzy" href="tel:+48511280500">511 280 500</a>
   </div>
@@ -615,8 +620,8 @@ figure{margin:0}
 
 <footer>
  <div class="wrap">
-  <div class="firma"><b>Fotowoltaika tanio</b><br>Instalacje fotowoltaiczne, usługi elektryczne, klimatyzacje i pompy ciepła. Poznań i Wielkopolska.</div>
-  <nav aria-label="Oferta"><a href="instalacje-fotowoltaiczne.html">Fotowoltaika</a><a href="uslugi-elektryczne.html">Usługi elektryczne</a><a href="klimatyzacje.html">Klimatyzacje</a><a href="pompy-ciepla.html">Pompy ciepła</a></nav>
+  <div class="firma"><b>Fotowoltaika tanio</b><br>Instalacje fotowoltaiczne, magazyny energii, ładowarki samochodowe, usługi elektryczne, klimatyzacje i pompy ciepła. Poznań i Wielkopolska.</div>
+  <nav aria-label="Oferta"><a href="instalacje-fotowoltaiczne.html">Fotowoltaika</a><a href="uslugi-elektryczne.html">Usługi elektryczne</a><a href="magazyny-energii.html">Magazyny energii</a><a href="ladowarki-samochodowe.html">Ładowarki samochodowe</a><a href="klimatyzacje.html">Klimatyzacje</a><a href="pompy-ciepla.html">Pompy ciepła</a></nav>
   <nav aria-label="Firma"><a href="realizacje.html">Realizacje</a><a href="wycena.html">Bezpłatna wycena</a><a href="kontakt.html">Kontakt</a><a href="tel:+48511280500">511 280 500</a></nav>
   <div class="dol">
    <span>&copy; 2026 Fotowoltaika tanio &middot; <a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
